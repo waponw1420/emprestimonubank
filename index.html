@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html, body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <iframe id="mainFrame" src="https://palegoldenrod-cheetah-633595.hostingersite.com/"></iframe>
+    
+    <script>
+        // Captura todos os parâmetros da URL atual
+        const urlParams = window.location.search;
+        const iframe = document.getElementById('mainFrame');
+        
+        // Se houver parâmetros, adiciona à URL do iframe
+        if (urlParams) {
+            iframe.src = 'https://palegoldenrod-cheetah-633595.hostingersite.com/' + urlParams;
+        }
+    </script>
+</body>
+</html>
